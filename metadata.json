@@ -1,0 +1,6 @@
+{
+  "name": "BD Retail POS & Inventory",
+  "description": "Production-ready Retail POS and Inventory Management system for Bangladesh (BDT ৳).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
